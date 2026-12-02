@@ -135,7 +135,6 @@ update:
     mov al, 1
     ret
 
-    +
 check:
 
     call check_line
